@@ -1,11 +1,9 @@
 ---
 name: conviction-under-doubt
-description: Act on deep inner conviction when external validation is absent, evidence
-  is lacking, or logic counsels retreat. When the calling is real, proof becomes secondary
-  to obedience.
+description: Act on deep inner conviction when external validation is absent, evidence is lacking, or logic counsels retreat. When the calling is real, proof becomes secondary to obedience.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - conviction-under-doubt
